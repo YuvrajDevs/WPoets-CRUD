@@ -1,0 +1,85 @@
+/*
+ * assets/css/variables.css
+ * Design tokens extracted from Moodboard.xlsx
+ * All values derived from official brand palette + typography guide
+ */
+
+:root {
+    /* ── Brand colours ─────────────────────────────────── */
+    --color-primary:       #c4351e;   /* brand-primary  */
+    --color-secondary:     #11324d;   /* brand-secondary — dark navy (page bg) */
+    --color-third:         #f0b91e;   /* brand-third    */
+    --color-fourth:        #64b4c8;   /* brand-fourth   — teal / slider bg */
+    --color-fifth:         #504682;   /* brand-fifth    */
+    --color-sixth:         #2fb1fc;   /* brand-sixth    */
+
+    /* ── Greyscale ──────────────────────────────────────── */
+    --color-gray-darker:   #2e3439;
+    --color-gray-dark:     #424242;
+    --color-gray:          #696969;
+    --color-gray-light:    #adadad;
+    --color-gray-lighter:  #d4d3d8;
+    --color-gray-white:    #f6f6f6;   /* lightest bg */
+    --color-white:         #ffffff;
+    --color-black:         #000000;
+
+    /* ── Semantic colours ───────────────────────────────── */
+    --color-success:       #56bd5b;
+    --color-info:          #0099fa;
+    --color-warning:       #f7b422;
+    --color-danger:        #e34c4c;
+
+    /* ── Typography ─────────────────────────────────────── */
+    --font-heading:        'Titillium Web', sans-serif;
+    --font-body:           'Open Sans', sans-serif;
+
+    --fw-light:            300;
+    --fw-regular:          400;
+    --fw-medium:           500;
+    --fw-semibold:         600;
+    --fw-bold:             700;
+    --fw-extrabold:        800;
+    --fw-ultrabold:        900;
+
+    --fs-smallest:         12px;
+    --fs-smaller:          13px;
+    --fs-small:            14px;
+    --fs-base:             16px;
+    --fs-big:              18px;
+    --fs-large:            20px;
+    --fs-larger:           24px;
+    --fs-largest:          28px;
+    --fs-huge:             34px;
+    --fs-jumbo:            40px;
+    --fs-giant:            64px;
+
+    --lh-base:             1.5;
+
+    /* ── Border radii ───────────────────────────────────── */
+    --br-3:                3px;
+    --br-5:                5px;
+    --br-6:                6px;
+    --br-10:               10px;
+    --br-50:               50px;
+
+    /* ── Spacing scale ──────────────────────────────────── */
+    --gap-1:               5px;
+    --gap-2:               10px;
+    --gap-3:               15px;
+    --gap-4:               20px;
+    --gap-5:               25px;
+    --gap-6:               30px;
+    --gap-7:               40px;   /* inferred */
+    --gap-8:               50px;
+    --gap-9:               60px;
+    --gap-10:              70px;
+
+    /* ── Tab + block sizing ─────────────────────────────── */
+    --tabs-width:          310px;
+    --image-panel-width:   430px;
+
+    /* ── Misc ───────────────────────────────────────────── */
+    --transition-base:     0.25s ease;
+    --shadow-sm:           0 2px 8px rgba(0,0,0,0.08);
+    --shadow-md:           0 4px 20px rgba(0,0,0,0.15);
+}

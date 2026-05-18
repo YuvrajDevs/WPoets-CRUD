@@ -1,0 +1,237 @@
+/*
+ * assets/css/components.css
+ * Reusable UI component styles (admin cards, alerts, tables, forms).
+ * Moodboard tokens only — no magic numbers.
+ */
+
+/* ── Flash / Alert messages ──────────────────────────── */
+.dl-alert {
+    padding:       var(--gap-3) var(--gap-4);
+    border-radius: var(--br-5);
+    font-size:     var(--fs-small);
+    margin-bottom: var(--gap-4);
+    border-left:   4px solid transparent;
+}
+.dl-alert--success {
+    background: rgba(86,189,91,0.12);
+    border-color: var(--color-success);
+    color: var(--color-success);
+}
+.dl-alert--danger {
+    background: rgba(227,76,76,0.12);
+    border-color: var(--color-danger);
+    color: var(--color-danger);
+}
+.dl-alert--info {
+    background: rgba(0,153,250,0.12);
+    border-color: var(--color-info);
+    color: var(--color-info);
+}
+
+/* ── Admin layout ─────────────────────────────────────── */
+.dl-admin-body {
+    background-color: var(--color-gray-white);
+    color:            var(--color-gray-darker);
+    font-family:      var(--font-body);
+    min-height:       100vh;
+}
+
+.dl-admin-sidebar {
+    width:            220px;
+    background-color: var(--color-secondary);
+    min-height:       100vh;
+    flex-shrink:      0;
+    padding:          var(--gap-5) 0;
+}
+
+.dl-admin-sidebar__brand {
+    padding:       0 var(--gap-4) var(--gap-5);
+    font-family:   var(--font-heading);
+    font-size:     var(--fs-large);
+    font-weight:   var(--fw-semibold);
+    color:         var(--color-white);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: var(--gap-4);
+    display:       block;
+}
+
+.dl-admin-sidebar__nav a {
+    display:     block;
+    padding:     var(--gap-2) var(--gap-4);
+    font-size:   var(--fs-small);
+    color:       var(--color-gray-light);
+    transition:  background-color var(--transition-base),
+                 color var(--transition-base);
+    border-left: 3px solid transparent;
+}
+.dl-admin-sidebar__nav a:hover,
+.dl-admin-sidebar__nav a.active {
+    background-color: rgba(255,255,255,0.07);
+    color:            var(--color-white);
+    border-left-color: var(--color-fourth);
+}
+
+.dl-admin-main {
+    flex:    1;
+    padding: var(--gap-6);
+    overflow-x: auto;
+}
+
+.dl-admin-topbar {
+    background:    var(--color-white);
+    border-bottom: 1px solid var(--color-gray-lighter);
+    padding:       var(--gap-3) var(--gap-6);
+    display:       flex;
+    align-items:   center;
+    justify-content: space-between;
+}
+
+.dl-admin-topbar__title {
+    font-family:  var(--font-heading);
+    font-size:    var(--fs-large);
+    font-weight:  var(--fw-semibold);
+    color:        var(--color-gray-darker);
+}
+
+/* ── Cards ────────────────────────────────────────────── */
+.dl-card {
+    background:    var(--color-white);
+    border-radius: var(--br-6);
+    box-shadow:    var(--shadow-sm);
+    padding:       var(--gap-5);
+    margin-bottom: var(--gap-5);
+}
+
+.dl-card__header {
+    display:         flex;
+    align-items:     center;
+    justify-content: space-between;
+    margin-bottom:   var(--gap-4);
+    padding-bottom:  var(--gap-3);
+    border-bottom:   1px solid var(--color-gray-lighter);
+}
+
+.dl-card__title {
+    font-family:  var(--font-heading);
+    font-size:    var(--fs-big);
+    font-weight:  var(--fw-semibold);
+    color:        var(--color-gray-darker);
+}
+
+/* ── Data tables ──────────────────────────────────────── */
+.dl-table {
+    width:       100%;
+    border-collapse: collapse;
+    font-size:   var(--fs-small);
+}
+
+.dl-table th {
+    background-color: var(--color-gray-white);
+    color:            var(--color-gray-dark);
+    font-weight:      var(--fw-semibold);
+    font-family:      var(--font-heading);
+    padding:          var(--gap-3) var(--gap-4);
+    text-align:       left;
+    border-bottom:    2px solid var(--color-gray-lighter);
+    white-space:      nowrap;
+}
+
+.dl-table td {
+    padding:       var(--gap-3) var(--gap-4);
+    border-bottom: 1px solid var(--color-gray-white);
+    color:         var(--color-gray-dark);
+    vertical-align: middle;
+}
+
+.dl-table tr:last-child td { border-bottom: none; }
+.dl-table tr:hover td { background-color: #fafafa; }
+
+/* ── Buttons ─────────────────────────────────────────── */
+.dl-btn {
+    display:         inline-flex;
+    align-items:     center;
+    gap:             6px;
+    padding:         8px var(--gap-4);
+    border:          none;
+    border-radius:   var(--br-5);
+    font-size:       var(--fs-small);
+    font-weight:     var(--fw-semibold);
+    font-family:     var(--font-body);
+    cursor:          pointer;
+    transition:      opacity var(--transition-base),
+                     background-color var(--transition-base);
+    text-decoration: none;
+}
+.dl-btn:hover { opacity: 0.85; }
+
+.dl-btn--primary   { background: var(--color-primary);  color: var(--color-white); }
+.dl-btn--secondary { background: var(--color-secondary); color: var(--color-white); }
+.dl-btn--success   { background: var(--color-success);  color: var(--color-white); }
+.dl-btn--danger    { background: var(--color-danger);   color: var(--color-white); }
+.dl-btn--sm        { padding: 5px var(--gap-3); font-size: var(--fs-smaller); }
+.dl-btn--outline {
+    background: transparent;
+    border: 1.5px solid currentColor;
+}
+
+/* ── Forms ───────────────────────────────────────────── */
+.dl-form-group {
+    margin-bottom: var(--gap-4);
+}
+
+.dl-label {
+    display:       block;
+    font-size:     var(--fs-small);
+    font-weight:   var(--fw-semibold);
+    color:         var(--color-gray-dark);
+    margin-bottom: var(--gap-1);
+}
+
+.dl-input,
+.dl-select,
+.dl-textarea {
+    display:          block;
+    width:            100%;
+    padding:          var(--gap-2) var(--gap-3);
+    font-size:        var(--fs-base);
+    font-family:      var(--font-body);
+    color:            var(--color-gray-darker);
+    background-color: var(--color-white);
+    border:           1.5px solid var(--color-gray-lighter);
+    border-radius:    var(--br-5);
+    transition:       border-color var(--transition-base),
+                      box-shadow var(--transition-base);
+    outline:          none;
+}
+
+.dl-input:focus,
+.dl-select:focus,
+.dl-textarea:focus {
+    border-color: var(--color-fourth);
+    box-shadow:   0 0 0 3px rgba(100,180,200,0.2);
+}
+
+.dl-textarea { min-height: 110px; resize: vertical; }
+
+.dl-form-error {
+    font-size:   var(--fs-smaller);
+    color:       var(--color-danger);
+    margin-top:  var(--gap-1);
+}
+
+/* ── Sort-order drag handle ───────────────────────────── */
+.dl-sort-handle {
+    cursor: grab;
+    color:  var(--color-gray-light);
+    padding: 0 var(--gap-2);
+}
+.dl-sort-handle:active { cursor: grabbing; }
+
+/* ── Image thumbnail preview ──────────────────────────── */
+.dl-thumb {
+    width:         64px;
+    height:        44px;
+    object-fit:    cover;
+    border-radius: var(--br-3);
+    border:        1px solid var(--color-gray-lighter);
+}

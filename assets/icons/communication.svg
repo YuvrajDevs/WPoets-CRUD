@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"
+     stroke="#c4351e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Envelope body -->
+  <rect x="6" y="18" width="38" height="28" rx="3"/>
+  <!-- Envelope flap -->
+  <polyline points="6,18 25,34 44,18"/>
+  <!-- Megaphone / bullhorn (right side) -->
+  <path d="M48 22 L58 18 L58 40 L48 36 Z"/>
+  <line x1="44" y1="22" x2="48" y2="22"/>
+  <line x1="44" y1="36" x2="48" y2="36"/>
+  <!-- Sound waves -->
+  <path d="M60 24 Q64 29 60 34" stroke-width="1.5"/>
+  <!-- Notification dot -->
+  <circle cx="44" cy="18" r="5" fill="#c4351e" stroke="none"/>
+  <text x="44" y="22" text-anchor="middle" font-size="7"
+        fill="white" stroke="none" font-family="sans-serif">!</text>
+</svg>

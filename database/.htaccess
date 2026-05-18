@@ -1,0 +1,2 @@
+# Deny all direct access — SQL files must never be downloadable
+Require all denied

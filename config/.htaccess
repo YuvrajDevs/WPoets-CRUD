@@ -1,0 +1,2 @@
+# Deny all direct access to PHP files in config/
+Require all denied
